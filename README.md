@@ -64,3 +64,7 @@ Tests cover claim reviews and source reviews. They check selective invalidation 
 This app does not fetch web pages, make claims for you, or prove that a statement is correct. A teacher must read the source and check each statement. The reading score is only a diagnostic. The arithmetic checker checks the mean and median for the values shown.
 
 All original code is under the MIT License. See `LICENSE`. No external packages or fonts are bundled.
+
+## Keep macOS permissions across local builds
+
+To reuse a signing identity, save its 40-character certificate SHA-1 fingerprint in `~/.config/macos-app-signing/io.github.gmperkinsmba.research-to-lessons`. Use a code-signing identity in your Mac keychain. Keep the private key in Keychain. Run the usual build command. The first change of identity can require new privacy approvals. If the configured signature fails verification, the build stops.

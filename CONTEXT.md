@@ -11,3 +11,7 @@
 - The readability panel reports word and sentence counts, Flesch Reading Ease, and Flesch-Kincaid grade as rough diagnostics.
 - The fictional lesson fixture cites official Python documentation and includes original paraphrases, source credit, and a link to the documentation license.
 - SQLite stores local work outside the checkout with owner-only directory and file permissions.
+
+## Local signing
+
+The optional per-app certificate fingerprint selects the same Keychain identity on each Mac build. The bundle identifier stays fixed. Signing failures stop the build.
